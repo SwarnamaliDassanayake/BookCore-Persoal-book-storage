@@ -2,7 +2,7 @@
 
 ### Personal Book Management System
 
-**Book Core** is a desktop software application developed to organize and manage a personal book collection [0.1.1]. Built with Java Swing for the graphical user interface and backed by a MySQL database, it provides a clean, structured, and reliable way to catalog books, authors, and publishing companies.
+**Book Core** is a desktop software application developed to organize and manage a personal book collection. Built with Java Swing for the graphical user interface and backed by a MySQL database, it provides a clean, structured, and reliable way to catalog books, authors, and publishing companies.
 
 The project demonstrates object-oriented programming principles and database-driven desktop application development for efficient personal library management.
 
@@ -10,14 +10,12 @@ The project demonstrates object-oriented programming principles and database-dri
 
 ## Project Preview
 
-A visual preview of this project, including available images and videos, can be explored through my official portfolio website [0.1.1].
+A visual preview of this project, including available images and videos, can be explored through my official portfolio website.
 
-**Portfolio:**  
-https://swarnamalidassanayake.github.io/swarnamali-portfolio/ [0.1.1]
+* **Portfolio:** [https://swarnamalidassanayake.github.io/swarnamali-portfolio/](https://swarnamalidassanayake.github.io/swarnamali-portfolio/)
+* **Projects Category:** Software Applications
 
-**Projects Category:** Software Applications [0.1.1]
-
-Visitors can explore the available project images and video demonstrations through the Projects section of my portfolio [0.1.1].
+Visitors can explore the available project images and video demonstrations through the Projects section of my portfolio.
 
 ---
 
@@ -81,9 +79,9 @@ Potential improvements and future enhancements for Book Core include:
 
 ## Copyright & Ownership
 
-Book Core is an original personal development project created under the Bigmate brand [0.1.1].
+Book Core is an original personal development project created under the Bigmate brand.
 
-**Copyright © 2026 Swarnamali Dassanayake. All rights reserved [0.1.1].**
+**Copyright © 2026 Swarnamali Dassanayake. All rights reserved.**
 
 All rights to the project source code, design, implementation, and associated materials are reserved by the project owner.
 
@@ -93,11 +91,11 @@ No license is granted for copying, modifying, distributing, or using this projec
 
 ## Author
 
-**Swarnamali Dassanayake** [0.1.1]  
-BSc (Hons) in Software Engineering [0.1.1]
+**Swarnamali Dassanayake**  
+*BSc (Hons) in Software Engineering*
 
-* **Portfolio:** https://swarnamalidassanayake.github.io/swarnamali-portfolio/ [0.1.1]
-* **GitHub:** https://github.com/SwarnamaliDassanayake [0.1.2]
-* **LinkedIn:** https://www.linkedin.com/in/swarnamali-dassanayake-b97639226/
+* **Portfolio:** [https://swarnamalidassanayake.github.io/swarnamali-portfolio/](https://swarnamalidassanayake.github.io/swarnamali-portfolio/)
+* **GitHub:** [https://github.com/SwarnamaliDassanayake](https://github.com/SwarnamaliDassanayake)
+* **LinkedIn:** [https://www.linkedin.com/in/swarnamali-dassanayake-b97639226/](https://www.linkedin.com/in/swarnamali-dassanayake-b97639226/)
 
-*Designed and developed by Swarnamali Dassanayake | Bigmate* [0.1.1]
+*Designed and developed by Swarnamali Dassanayake | Bigmate*
